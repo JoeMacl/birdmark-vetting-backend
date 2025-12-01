@@ -1,2 +1,32 @@
-# birdmark-vetting-backend
-Standalone showcase of my backend work for the BirdMark Vetting Feature. Includes server-side actions, TypeScript logic, validation, database schema design, and record processing used to support the bird mortality vetting workflow.
+# BirdMark Vetting Backend — Feature Showcase
+
+This repository showcases the **backend work** I implemented for the **BirdMark Vetting Feature**, developed during my capstone project with Gopher Industries in T2 2025.  
+The feature supports crowdsourced vetting of bird mortality records inspired by platforms like Galaxy Zoo, helping improve data quality and research outcomes.
+
+This repo contains only **my personal backend contributions**, extracted for portfolio purposes.
+
+---
+
+## Feature Overview
+
+The Vetting Feature enables users to:
+
+- View bird mortality images and their associated metadata  
+- Agree, disagree, or skip incorrect/uncertain records  
+- Submit corrections for fields such as species, latitude/longitude, and date  
+- Increase a record’s vetting confidence score  
+- Remove fully vetted records from the queue  
+- Log all votes for quality auditing  
+
+My backend contributions focused on the **server-side logic, validation, and record processing** needed to support this workflow.
+
+---
+
+## Technologies Used
+
+- **TypeScript**
+- **Next.js (App Router & Server Actions)**
+- **MySQL**
+- **Prisma / SQL scripts**
+- **Node.js**
+- **API design**
